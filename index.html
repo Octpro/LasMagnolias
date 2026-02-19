@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Las Magnolias - Golosinas artesanales de alta calidad en Córdoba. 20 años de trayectoria. Bombones de fruta sin TACC, tabletas de dulce de leche y paletas de caramelo veganas. Venta por mayor.">
+    <meta name="keywords" content="venta de golosinas por mayor Córdoba, bombones de fruta sin TACC, paletas de caramelo artesanales, golosinas artesanales Córdoba, dulce de leche artesanal, productos sin gluten Córdoba">
+    <title>Las Magnolias - Golosinas Artesanales de Alta Calidad | Córdoba</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpg" href="img/icono-magnolias.jpeg">
+    <link rel="apple-touch-icon" href="img/icono-magnolias.jpeg">
+    
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-cream font-sans">
+    <!-- Menú Sticky -->
+    <nav id="navbar" class="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-candy-cane text-2xl text-caramel"></i>
+                    <span class="text-xl font-bold text-gray-800 font-serif">Las Magnolias</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#inicio" class="nav-link text-gray-700 hover:text-caramel transition-colors">Inicio</a>
+                    <a href="#historia" class="nav-link text-gray-700 hover:text-caramel transition-colors">Historia</a>
+                    <a href="#productos" class="nav-link text-gray-700 hover:text-caramel transition-colors">Productos</a>
+                    <a href="#contacto" class="nav-link text-gray-700 hover:text-caramel transition-colors">Contacto</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Menú móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="container mx-auto px-4 py-4 space-y-3">
+                <a href="#inicio" class="block text-gray-700 hover:text-caramel transition-colors">Inicio</a>
+                <a href="#historia" class="block text-gray-700 hover:text-caramel transition-colors">Historia</a>
+                <a href="#productos" class="block text-gray-700 hover:text-caramel transition-colors">Productos</a>
+                <a href="#contacto" class="block text-gray-700 hover:text-caramel transition-colors">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative min-h-screen h-screen flex items-center justify-center">
+        <!-- Imagen de fondo -->
+        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('img/banner-golosinas.jpg');"></div>
+        <!-- Overlay oscuro 50% -->
+        <div class="absolute inset-0 bg-black/50"></div>
+        <!-- Contenido -->
+        <div class="relative z-10 container mx-auto px-4 text-center">
+            <div class="max-w-4xl mx-auto fade-in">
+                <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-white mb-6 font-serif leading-tight">
+                    Las Magnolias: Dulzura Artesanal de Córdoba
+                </h1>
+                <p class="text-sm sm:text-base md:text-lg lg:text-xl text-white/95 mb-6 md:mb-8 max-w-2xl mx-auto leading-relaxed">
+                    Más de 20 años elaborando productos tradicionales con calidad de exportación. Sin TACC y Aptos Veganos.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="#productos" class="inline-flex items-center justify-center px-6 py-3 sm:px-8 sm:py-4 rounded-full text-base sm:text-lg font-semibold bg-white text-gray-800 shadow-lg hover:shadow-xl hover:bg-gray-50 transition-all duration-300 transform hover:-translate-y-1">
+                        <i class="fas fa-th-large mr-2"></i>
+                        Ver Catálogo
+                    </a>
+                    <a href="https://wa.me/543517558635?text=Hola!%20Me%20interesa%20contacto%20mayorista" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-6 py-3 sm:px-8 sm:py-4 rounded-full text-base sm:text-lg font-semibold border-2 border-white text-white hover:bg-white hover:text-gray-800 transition-all duration-300">
+                        <i class="fab fa-whatsapp mr-2"></i>
+                        Contacto Mayorista
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Badges de Diferenciales -->
+    <section class="relative py-12 md:py-16 bg-white border-y border-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap justify-center items-center gap-6 md:gap-12">
+                <div class="badge-item flex items-center space-x-3 fade-in">
+                    <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center">
+                        <i class="fas fa-leaf text-green-600 text-xl"></i>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-gray-800">Libre de Gluten</p>
+                        <p class="text-sm text-gray-600">Sin TACC</p>
+                    </div>
+                </div>
+                <div class="badge-item flex items-center space-x-3 fade-in">
+                    <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center">
+                        <i class="fas fa-seedling text-purple-600 text-xl"></i>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-gray-800">Apto Vegano</p>
+                        <p class="text-sm text-gray-600">Bombones y Paletas</p>
+                    </div>
+                </div>
+                <div class="badge-item flex items-center space-x-3 fade-in">
+                    <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center">
+                        <i class="fas fa-certificate text-blue-600 text-xl"></i>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-gray-800">Habilitaciones</p>
+                        <p class="text-sm text-gray-600">RNE / RNPA</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Historia -->
+    <section id="historia" class="relative py-16 md:py-24 bg-white pt-20 md:pt-24">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-8 font-serif fade-in">
+                    Nuestra Historia
+                </h2>
+                <div class="prose prose-lg mx-auto fade-in">
+                    <p class="text-gray-700 text-lg leading-relaxed mb-4">
+                        Con más de <strong class="text-caramel">20 años de trayectoria</strong> en Córdoba, 
+                        Las Magnolias se ha consolidado como referente en la elaboración de golosinas artesanales 
+                        de alta calidad. Nuestro compromiso va más allá de la producción: creemos en el valor de 
+                        la relación humana, en conocer a cada cliente y entender sus necesidades.
+                    </p>
+                    <p class="text-gray-700 text-lg leading-relaxed mb-4">
+                        Cada producto que elaboramos lleva el sello de la tradición artesanal, combinando recetas 
+                        familiares con procesos cuidadosos que preservan el sabor auténtico. Trabajamos con 
+                        ingredientes seleccionados y procesos que respetan tanto la calidad como las necesidades 
+                        especiales de nuestros clientes.
+                    </p>
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        En Las Magnolias, no solo vendemos golosinas; construimos relaciones comerciales duraderas 
+                        basadas en la confianza, la calidad y el servicio personalizado que caracteriza a las 
+                        empresas con historia.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo de Productos -->
+    <section id="productos" class="py-16 md:py-24 bg-gradient-to-b from-white to-cream">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-8 font-serif fade-in">
+                Nuestros Productos
+            </h2>
+            
+            <!-- Barra de Filtros por Categoría -->
+            <div class="flex flex-wrap justify-center gap-3 mb-12 fade-in">
+                <button class="filter-btn active px-6 py-2 rounded-full text-sm font-semibold transition-all duration-300 bg-caramel text-white shadow-sm hover:shadow-md" data-categoria="todos">
+                    Todos
+                </button>
+            </div>
+            
+            <!-- Grid de Productos (se renderiza dinámicamente) -->
+            <div id="productos-grid" class="grid grid-cols-1 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
+                <!-- Los productos se renderizarán aquí dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de Contacto -->
+    <section id="contacto" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-4 font-serif fade-in">
+                    Contacto Comercial
+                </h2>
+                <p class="text-center text-gray-600 mb-8 fade-in">
+                    Complete el formulario y nos pondremos en contacto con usted para coordinar muestras y condiciones comerciales.
+                </p>
+                <form id="contact-form" class="bg-cream rounded-2xl shadow-lg p-6 md:p-8 space-y-6 fade-in">
+                    <div>
+                        <label for="nombre" class="block text-gray-700 font-semibold mb-2">
+                            <i class="fas fa-user mr-2 text-caramel"></i>Nombre / Razón Social *
+                        </label>
+                        <input type="text" id="nombre" name="nombre" required
+                            class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-caramel focus:border-transparent outline-none transition-all">
+                    </div>
+                    <div>
+                        <label for="domicilio" class="block text-gray-700 font-semibold mb-2">
+                            <i class="fas fa-map-marker-alt mr-2 text-caramel"></i>Domicilio *
+                        </label>
+                        <input type="text" id="domicilio" name="domicilio" required
+                            class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-caramel focus:border-transparent outline-none transition-all">
+                    </div>
+                    <div>
+                        <label for="ciudad" class="block text-gray-700 font-semibold mb-2">
+                            <i class="fas fa-city mr-2 text-caramel"></i>Ciudad *
+                        </label>
+                        <input type="text" id="ciudad" name="ciudad" required
+                            class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-caramel focus:border-transparent outline-none transition-all">
+                    </div>
+                    <div>
+                        <label for="telefono" class="block text-gray-700 font-semibold mb-2">
+                            <i class="fas fa-phone mr-2 text-caramel"></i>Teléfono *
+                        </label>
+                        <input type="tel" id="telefono" name="telefono" required
+                            class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-caramel focus:border-transparent outline-none transition-all">
+                    </div>
+                    <div>
+                        <label for="mensaje" class="block text-gray-700 font-semibold mb-2">
+                            <i class="fas fa-comment mr-2 text-caramel"></i>Mensaje (opcional)
+                        </label>
+                        <textarea id="mensaje" name="mensaje" rows="4"
+                            class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-caramel focus:border-transparent outline-none transition-all resize-none"></textarea>
+                    </div>
+                    <button type="submit" class="w-full btn-primary py-4 rounded-lg text-lg font-semibold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <i class="fas fa-paper-plane mr-2"></i>
+                        Enviar Consulta
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12 mt-16 md:mt-20">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-2">
+                        <i class="fas fa-candy-cane text-xl text-caramel"></i>
+                        <span class="text-xl font-bold font-serif">Las Magnolias</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Golosinas Artesanales desde 2004</p>
+                </div>
+                <div class="text-center md:text-right">
+                    <p class="text-gray-400 text-sm mb-2">Córdoba, Argentina</p>
+                    <p class="text-gray-400 text-sm">lasmagnolias.com.ar</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400 text-sm">
+                <p>&copy; 2024 Las Magnolias. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Flotante de WhatsApp -->
+    <a href="https://wa.me/5493512217671?text=Hola!%20Me%20interesa%20conocer%20más%20sobre%20sus%20productos" 
+       target="_blank" 
+       class="whatsapp-btn fixed bottom-6 right-6 w-16 h-16 bg-green-500 rounded-full shadow-2xl flex items-center justify-center text-white text-2xl hover:bg-green-600 transition-all duration-300 transform hover:scale-110 z-50">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

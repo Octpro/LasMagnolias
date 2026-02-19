@@ -1,0 +1,52 @@
+{
+  "empresa": {
+    "nombre": "Las Magnolias",
+    "historia": "Más de 20 años dedicados a la elaboración de productos artesanales en Córdoba.",
+    "contacto": {
+      "fabrica": ["351 2217671", "351 4521343"],
+      "ventas_whatsapp": "351 7558635",
+      "emails": ["info@lasmagnolias.com.ar", "ventas@lasmagnolias.com.ar"]
+    }
+  },
+  "categorias": [
+    {
+      "nombre": "Estuches",
+      "productos": [
+        { "nombre": "Estuche de Bombones de Fruta Clásicos", "unidades": 12, "img": "img/bombones-fruta-clasicos.jpg", "certificaciones": ["Sin TACC", "Vegano"], "sabores": ["Frutilla", "Limón", "Ananá", "Naranja", "Manzana", "Uva"] },
+        { "nombre": "Estuche de Tabletas de Dulce de Leche", "unidades": 8, "img": "img/tabletas-dulce-leche.jpg", "certificaciones": ["Sin TACC"], "sabores": ["Chocolate", "Coco", "Crocante de Maní", "Clásico"] }
+      ]
+    },
+    {
+      "nombre": "Hexagonales",
+      "productos": [
+        { "nombre": "Hexagonal de Bombones de Fruta Clásicos", "unidades": 20, "img": "img/bombones-fruta-clasicos-hexagonal.jpg", "sabores": ["Frutilla", "Limón", "Ananá", "Naranja", "Manzana", "Uva"], "certificaciones": ["Sin TACC", "Vegano"] },
+        { "nombre": "Hexagonal de Tabletas de Dulce de Leche", "unidades": 18, "img": "img/tabletas-dulce-leche-hexagonal.jpg", "sabores": ["Chocolate", "Coco", "Crocante de Maní", "Dulce de Leche Casero"], "certificaciones": ["Sin TACC"] }
+      ]
+    },
+    {
+      "nombre": "Displays",
+      "productos": [
+        { "nombre": "Display de Bombones de Fruta Clásicos", "unidades": 54, "img": "img/bombones-clasicos-display.jpg", "sabores": ["Frutilla", "Limón", "Ananá", "Naranja", "Manzana", "Uva"] },
+        { "nombre": "Display de Bombones de Fruta Tropicales", "unidades": 54, "img": "img/bombones-tropicales-display.jpg", "sabores": ["Cereza", "Maracuyá", "Kiwi", "Arándano", "Frutos Rojos", "Coco"] },
+        { "nombre": "Display de Tabletas de Dulce de Leche", "unidades": 48, "img": "img/tabletas-dulce-leche-display.jpg", "sabores": ["Chocolate", "Coco", "Crocante de Maní", "Dulce de Leche Casero"] }
+      ]
+    },
+    {
+      "nombre": "Granel",
+      "productos": [
+        { "nombre": "Bombones de Frutas Clásicas | Granel", "unidades_aprox": 187, "img": "img/bombones-granel.jpg", "envuelto": true, "sabores": ["Frutilla", "Limón", "Ananá", "Naranja", "Manzana", "Uva"] },
+        { "nombre": "Bombones de Frutas Tropicales | Granel", "unidades_aprox": 187, "img": "img/bombones-granel-tropicales.jpg", "envuelto": true, "sabores": ["Cereza", "Maracuyá", "Kiwi", "Arándano", "Frutos Rojos", "Coco"] },
+        { "nombre": "Tabletas de Dulce de Leche | Granel", "unidades_aprox": 166, "img": "img/tabletas-granel.jpg", "envuelto": true, "sabores": ["Chocolate", "Coco", "Crocante de Maní", "Dulce de Leche Casero"] },
+        { "nombre": "Bombones sin envoltura (Caja 1kg)", "unidades": 62, "img": "img/bombones-sin-envoltura.jpg", "envuelto": false, "sabores": ["Clásicos", "Tropicales"] }
+      ]
+    },
+    {
+      "nombre": "Línea Premium & Sólidos",
+      "productos": [
+        { "nombre": "Cofre de Madera con Bombones de Fruta ", "peso": "380g", "unidades": 24, "img": "img/cofre-madera-bombones.jpg", "sabores": ["Clásicos", "Tropicales"] },
+        { "nombre": "Cofre de Madera con Tabletas", "peso": "290g", "unidades": 16, "img": "img/cofre-madera-tabletas.jpg", "sabores": ["Chocolate", "Coco", "Crocante de Maní", "Dulce de Leche Casero"] },
+        { "nombre": "Dulce de Leche Sólido (Pan)", "presentaciones": ["250g", "500g"], "img": "img/dulce-de-leche-solido-pan.jpg", "certificaciones": ["Sin TACC"] }
+      ]
+    }
+  ]
+}

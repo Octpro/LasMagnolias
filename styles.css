@@ -1,0 +1,322 @@
+/* Configuración de colores personalizados para Tailwind */
+:root {
+    --caramel: #D2691E;
+    --cream: #FEF9F3;
+    --chocolate: #5D4037;
+}
+
+/* Aplicar colores personalizados */
+.bg-cream {
+    background-color: var(--cream);
+}
+
+.text-caramel {
+    color: var(--caramel);
+}
+
+.bg-caramel {
+    background-color: var(--caramel);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #D2691E 0%, #CD853F 100%);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #CD853F 0%, #D2691E 100%);
+}
+
+.btn-secondary {
+    border-color: var(--caramel);
+    color: var(--caramel);
+}
+
+/* Hero Section - fondo pantalla completa */
+#inicio {
+    position: relative;
+    overflow: hidden;
+}
+
+#inicio > div:first-child {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    z-index: 1;
+}
+
+#inicio > div:nth-child(2) {
+    position: absolute;
+    z-index: 2;
+}
+
+#inicio > div:last-child {
+    position: relative;
+    z-index: 10;
+}
+
+/* Fuentes personalizadas */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.font-serif {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Animaciones fade-in */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Estilos para el navbar sticky */
+#navbar {
+    transition: all 0.3s ease;
+}
+
+#navbar.scrolled {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos para las tarjetas de productos */
+.product-card {
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Estilos para badges */
+.badge-item {
+    transition: transform 0.3s ease;
+}
+
+.badge-item:hover {
+    transform: scale(1.05);
+}
+
+/* Botón de WhatsApp */
+.whatsapp-btn {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+    }
+    50% {
+        box-shadow: 0 0 0 10px rgba(34, 197, 94, 0);
+    }
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Estilos para el formulario */
+input:focus,
+textarea:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px -1px rgba(210, 105, 30, 0.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .fade-in {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    
+    .whatsapp-btn {
+        width: 56px;
+        height: 56px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 24px;
+    }
+}
+
+/* Estilos adicionales para mejor legibilidad */
+.prose p {
+    margin-bottom: 1rem;
+}
+
+/* Efecto de hover en enlaces del menú */
+.nav-link {
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: var(--caramel);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Mejoras visuales para inputs */
+input[type="text"],
+input[type="tel"],
+textarea {
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="tel"]:focus,
+textarea:focus {
+    border-color: var(--caramel);
+}
+
+/* Estilos para el menú móvil */
+#mobile-menu {
+    animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ============================================
+   ESTILOS PARA EL CATÁLOGO DINÁMICO
+   ============================================ */
+
+/* Botones de filtro (pills) */
+.filter-btn {
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.filter-btn:hover {
+    transform: translateY(-2px);
+}
+
+.filter-btn.active {
+    box-shadow: 0 2px 4px rgba(210, 105, 30, 0.2);
+}
+
+/* Cards de productos - estilo Clean & Professional */
+.product-card {
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    background: white;
+}
+
+.product-card:hover {
+    border-color: rgba(210, 105, 30, 0.2);
+}
+
+/* Animación suave para el grid de productos */
+#productos-grid {
+    transition: opacity 0.3s ease;
+}
+
+/* Tags de sabores */
+.product-card .bg-gray-100 {
+    transition: all 0.2s ease;
+}
+
+.product-card:hover .bg-gray-100 {
+    background-color: #f3f4f6;
+    transform: scale(1.02);
+}
+
+/* Certificaciones con colores institucionales */
+.product-card .bg-red-100 {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.product-card .bg-green-100 {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+/* Espaciado mejorado para las cards */
+.product-card > div:last-child {
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Botón de WhatsApp en las cards */
+.product-card .btn-primary {
+    font-size: 0.875rem;
+    padding: 0.625rem 1rem;
+}
+
+.product-card .btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px -1px rgba(210, 105, 30, 0.3);
+}
+
+/* Estilos para imágenes de productos */
+.product-card img {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+.product-card img[src=""],
+.product-card img:not([src]) {
+    opacity: 0;
+}
+
+/* Placeholder mejorado para imágenes faltantes */
+.product-card .bg-gradient-to-br {
+    position: relative;
+}
+
+.product-card .bg-gradient-to-br::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(0,0,0,0.05) 100%);
+    pointer-events: none;
+}
+
+/* Mejoras responsive para el catálogo */
+@media (max-width: 1024px) {
+    #productos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    #productos-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .filter-btn {
+        font-size: 0.75rem;
+        padding: 0.5rem 1rem;
+    }
+    
+    .product-card img {
+        height: 200px;
+    }
+}
